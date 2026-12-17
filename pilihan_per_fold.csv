@@ -1,0 +1,26 @@
+ulangan,fold,algoritma,target,inner_MAE,params
+0,0,XGBoost,asli,12.191670103073118,"{'model__max_depth': 2, 'model__n_estimators': 200}"
+0,1,Random Forest,log,10.15778484558203,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 3}"
+0,2,Random Forest,asli,7.3032040815664825,"{'model__max_depth': 6, 'model__min_samples_leaf': 3}"
+0,3,Random Forest,log,11.29460359851664,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 3}"
+0,4,Random Forest,log,10.60002928956915,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 1}"
+1,0,SVR,asli,11.933804093376429,{'model__C': 3}
+1,1,KNN,log,11.956373762871634,{'regressor__model__n_neighbors': 9}
+1,2,Ridge,log,11.145861334339498,{'regressor__model__alpha': 1}
+1,3,KNN,log,7.627631678175867,{'regressor__model__n_neighbors': 5}
+1,4,Random Forest,asli,10.502524809419768,"{'model__max_depth': 6, 'model__min_samples_leaf': 1}"
+2,0,Ridge,log,10.217796046406846,{'regressor__model__alpha': 0.3}
+2,1,Random Forest,log,10.046687887399305,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 3}"
+2,2,Gradient Boosting,asli,10.775710124836452,"{'model__loss': 'absolute_error', 'model__max_depth': 2, 'model__n_estimators': 100}"
+2,3,Random Forest,asli,9.647726027847654,"{'model__max_depth': 6, 'model__min_samples_leaf': 3}"
+2,4,Random Forest,log,10.557499831190729,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 3}"
+3,0,Random Forest,log,10.050692513545528,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 3}"
+3,1,SVR,log,11.24008176172429,{'regressor__model__C': 3}
+3,2,Random Forest,log,10.44803336782801,"{'regressor__model__max_depth': 6, 'regressor__model__min_samples_leaf': 3}"
+3,3,Gradient Boosting,asli,8.32198578569002,"{'model__loss': 'absolute_error', 'model__max_depth': 2, 'model__n_estimators': 100}"
+3,4,Gradient Boosting,asli,11.810051053863562,"{'model__loss': 'absolute_error', 'model__max_depth': 1, 'model__n_estimators': 100}"
+4,0,SVR,asli,11.513903870888367,{'model__C': 3}
+4,1,XGBoost,log,9.496924069227077,"{'regressor__model__max_depth': 2, 'regressor__model__n_estimators': 200}"
+4,2,SVR,asli,9.938100463944803,{'model__C': 10}
+4,3,Ridge,log,10.755364961408945,{'regressor__model__alpha': 1}
+4,4,SVR,log,11.195110089035818,{'regressor__model__C': 3}
